@@ -353,6 +353,7 @@ export function createProviderExtension<TModelConfig extends BaseModelConfig>(
 					await context.publish({
 						persist: {
 							models: toStoredModels(models),
+							checkedAt: Date.now(),
 						},
 					});
 				}
