@@ -1,9 +1,6 @@
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { createProviderExtension, type BaseModelConfig } from "@pi-extensions/shared";
-import { recomputeCompat, toModelConfig, toModelConfigs, type AnyRouterModelConfig } from "../providers/anyrouter-dev/src/catalog";
-import { fetchCatalog as fetchAnyRouterCatalog, type CatalogFetchOptions } from "../providers/anyrouter-dev/src/fetch-catalog";
-import { toModelConfig as toAIHubMixModelConfig, toModelConfigs as toAIHubMixModelConfigs, type AIHubMixModelConfig } from "../providers/aihubmix-com/src/catalog";
-import { fetchCatalog as fetchAIHubMixCatalog } from "../providers/aihubmix-com/src/fetch-catalog";
+import { recomputeCompat } from "../../providers/anyrouter-dev/src/catalog";
 
 /**
  * pi-hub: All-in-one pi extension registering both providers.
