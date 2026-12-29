@@ -6,7 +6,7 @@
       "name": "pi-anyrouter-dev",
       "devDependencies": {
         "@nx-devkit/prepare-for-release": "^0.1.23",
-        "@nx-devkit/sverka": "^0.0.1",
+        "@nx-devkit/sverka": "^0.0.5",
         "@nx-devkit/typescript": "^0.2.19",
         "@nx/devkit": "^24.0.0",
         "@nx/js": "^24.0.0",
@@ -386,7 +386,7 @@
 
     "@nx-devkit/prepare-for-release": ["@nx-devkit/prepare-for-release@0.1.23", "", { "dependencies": { "@nx/devkit": "^22.0.0 || ^23.0.0", "tinyglobby": "^0.2.0" } }, "sha512-1b6qqJg2Sd9zOfLPo/MkIx1wlXokAaQwwHMjlh/UO4Wkj/yHjtgFDNOEB3eYYEt4STzlvWAf+jYL1/qrAWgRDA=="],
 
-    "@nx-devkit/sverka": ["@nx-devkit/sverka@0.0.1", "", { "dependencies": { "@nx/devkit": "^22.0.0 || ^23.0.0", "@sverka/runtime": "^0.2.28", "@sverka/sdk": "^0.2.28", "@sverka/workflow": "^0.2.28", "jsonc-parser": "^3.3.1" } }, "sha512-XfFypdaxfwfnJ3oGq3uQY/iYG0XWu3nqKNOWOKED6cCCM6xMpinu26L6Gn87I8A9fzX2+gXW76gE/vrHQoSsqA=="],
+    "@nx-devkit/sverka": ["@nx-devkit/sverka@0.0.5", "", { "dependencies": { "@nx/devkit": "^24.0.0", "@sverka/runtime": "^0.2.28", "@sverka/sdk": "^0.2.28", "@sverka/workflow": "^0.2.28", "jsonc-parser": "^3.3.1" } }, "sha512-MCsuU0gOUrUvWd8Bp30p25Uydx+1z23zkiwLkSX2nqr20F3eN7l/JoGFUUUzNwXpAFAaW0ze3o766HS6CNKaAg=="],
 
     "@nx-devkit/typescript": ["@nx-devkit/typescript@0.2.19", "", { "dependencies": { "@nx/devkit": "^22.0.0 || ^23.0.0", "jsonc-parser": "^3.3.1" }, "peerDependencies": { "@biomejs/biome": "^2.0.0", "eslint": "^9.0.0", "oxlint": "^1.0.0", "tsdown": "^0.22.0", "typescript": "^6.0.0", "vitest": "^4.0.0" }, "optionalPeers": ["@biomejs/biome", "eslint", "oxlint", "tsdown", "vitest"], "bin": { "nx-devkit-typescript": "dist/bin/init.mjs" } }, "sha512-Xs/fPKVGovSE9VfQRnVpS26rOA0qxubHaSCWvsMt2eGnGwbAXxeyfcq83vq4Nge8VuYEmOv+5ewtgrkz0o5dIw=="],
 
@@ -1213,8 +1213,6 @@
     "@earendil-works/pi-coding-agent/undici": ["undici@8.10.2", "", {}, "sha512-/y4/bH9YNU5hi9NIrpOuvGXFcxrj3CMrV+/AYpowAYTpHn8gX/XPFjNy766FPoYY0miQhdW977JFWKGNhBdwyQ=="],
 
     "@nx-devkit/prepare-for-release/@nx/devkit": ["@nx/devkit@23.3.0", "", { "dependencies": { "ejs": "5.0.1", "minimatch": "10.2.5", "semver": "^7.6.3", "tslib": "^2.3.0", "yargs-parser": "21.1.1" }, "peerDependencies": { "nx": ">= 22 <= 24 || ^23.0.0-0" } }, "sha512-xGSV4gCwQsVdt49VRcfxd2L31dAO/9t9Isv2bM5O89vyEzwd/tkW/IQwUzWn3OdhCnHayd37S1tDyJ5DilCv7w=="],
-
-    "@nx-devkit/sverka/@nx/devkit": ["@nx/devkit@23.3.0", "", { "dependencies": { "ejs": "5.0.1", "minimatch": "10.2.5", "semver": "^7.6.3", "tslib": "^2.3.0", "yargs-parser": "21.1.1" }, "peerDependencies": { "nx": ">= 22 <= 24 || ^23.0.0-0" } }, "sha512-xGSV4gCwQsVdt49VRcfxd2L31dAO/9t9Isv2bM5O89vyEzwd/tkW/IQwUzWn3OdhCnHayd37S1tDyJ5DilCv7w=="],
 
     "@nx-devkit/typescript/@nx/devkit": ["@nx/devkit@23.3.0", "", { "dependencies": { "ejs": "5.0.1", "minimatch": "10.2.5", "semver": "^7.6.3", "tslib": "^2.3.0", "yargs-parser": "21.1.1" }, "peerDependencies": { "nx": ">= 22 <= 24 || ^23.0.0-0" } }, "sha512-xGSV4gCwQsVdt49VRcfxd2L31dAO/9t9Isv2bM5O89vyEzwd/tkW/IQwUzWn3OdhCnHayd37S1tDyJ5DilCv7w=="],
 
