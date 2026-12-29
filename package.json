@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@nx-devkit/prepare-for-release": "^0.1.23",
-    "@nx-devkit/sverka": "^0.0.1",
+    "@nx-devkit/sverka": "^0.0.5",
     "@nx-devkit/typescript": "^0.2.19",
     "@nx/devkit": "^24.0.0",
     "@nx/js": "^24.0.0",
